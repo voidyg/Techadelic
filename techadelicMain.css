@@ -1,3 +1,97 @@
 html {
   background-color: #652e87
 }
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 96%;
+  padding-left: 2%;
+  padding-right: 2%;
+  margin: auto;
+}
+
+.navIcon {
+  width: 5%;
+}
+
+#navOptions {
+  display: none;
+}
+
+#headerImage {
+  padding-top: 10px;
+  height: 500px;
+  background-image: url(tv.jpg);
+  background-color: #652e87;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+#headerHeading {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 50px; 
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#cardsDiv {
+  background-color: #9545c6;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  width: 96%;
+  justify-content: center;
+}
+
+#cardCarousel {
+  display: flex; 
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.card {
+  width: 28%;
+  height: 300px;
+  background-color: #652e87;
+  border: 5px solid #6b6b6b;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.cardImage {
+  width: 75%;
+}
+
+.cardLink {
+  width: 75%;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2.5px solid #6b6b6b;
+  text-decoration: none;
+  font-size: 20px;
+  border-radius: 15%;
+  color: white;
+}  
+
+#contactCard {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#contactIcon {
+  width: 15%;
+}
