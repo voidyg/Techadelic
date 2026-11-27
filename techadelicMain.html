@@ -8,11 +8,7 @@
     <title>Techadelic</title>
 </head>
 <body>
-    <header>
-        <h1 id="headerHead">Techadelic</h1>
-    </header>
-
-    <nav>
+    <nav> <!-- look into css grid method -->
         <img class="navIcon" id="menuIcon" src="menu.png" alt="Menu">
         <div id="navOptions">
      .      <a href="techadelicMain.html">Home</a>
@@ -23,17 +19,51 @@
         </div>
 
         <p id="navText">Free shipping on all orders $50+</p>
-        
+
+      <img class="navIcon" id="searchIcon" src="search.png" alt="magnifying glass icon">
+      <img class="navIcon" id="cartIcon" src="shopping-cart.png" alt="shopping cart icon">
+      
     </nav>
+  
+    <header>
+      <div id="headerImage">
+        <div id="headerHeading">
+          <h1 id="headingText">Techadelic</h1>
+        </div>
+      </div>
+    </header>
 
-    <article>
+    <div id="cardsDiv">
+      <article id="cardCarousel">
+        <div id="consoleCard" class="card">
+          <img class="cardImage" id="vectrex" src="vectrex.jpg" alt="vectrex console">
+          <a id="consolesLink" class="cardLink" href="techadelicConsoles.html" target="_blank">Consoles</a>
+        </div>
+        
+        <div id="phoneCard" class="card">
+          <img class="cardImage" id="cellPhone" src="cell phone.webp" alt="retro cell phone">
+          <a id="phonesLink" class="cardLink" href="techadelicPhones.html" target="_blank">Phones</a>
+        </div>
 
-    </article>
+        <div id="computerCard" class="card">
+          <img class="cardImage" id="computer" src="computer.webp" alt="retro computer">
+          <a id="computersLink" class="cardLink" href="techadelicComputers.html" target="_blank">Computers</a>
+        </div>
+      </article>
 
-    <aside>
+      <aside id="contactCard">
+        <img id="contactIcon" src="mail-dot.png" alt="mail icon">
 
-    </aside>
-
+        <h2 id="contactTitle">Sign up for our newsletter!</h2>
+        
+        < id="contactForm">
+          <label for="firstName" id="fNameLabel" class="formLabel">First Name</label>
+          <input type="text"></input>
+        </form>
+      </aside>
+ 
+    </div>  
+      
     <footer>
 
     </footer>
