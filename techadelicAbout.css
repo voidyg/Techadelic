@@ -1,0 +1,19 @@
+html {
+  background-color: #652e87
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 96%;
+  padding-left: 2%;
+  padding-right: 2%;
+  margin: auto;
+}
+.navIcon {
+  width: 5%;
+}
+#navOptions {
+  display: none;
+}
