@@ -5,15 +5,22 @@ html {
 nav {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  width: 96%;
-  padding-left: 2%;
-  padding-right: 2%;
-  margin: auto;
+  justify-content: space-around;
+  position: fixed;
+  z-index: 1;
+  background-color: #652e87;
 }
+
 
 .navIcon {
   width: 5%;
+  height: auto;
+  margin: 3px;
+}
+
+#navText {
+  width: 50%;
+  text-align: center;
 }
 
 #navOptions {
@@ -43,11 +50,11 @@ nav {
 
 #cardsDiv {
   background-color: #9545c6;
-  margin: auto;
   display: flex;
   flex-direction: column;
   width: 96%;
   justify-content: center;
+  margin-top: 40px;
 }
 
 #cardCarousel {
@@ -55,12 +62,12 @@ nav {
   flex-direction: row;
   justify-content: space-around;
   align-items: center;
-  margin-top: 10px;
+  margin-top: 40px;
 }
 
 .card {
   width: 28%;
-  height: 300px;
+  height: 250px;
   background-color: #652e87;
   border: 5px solid #6b6b6b;
   display: flex;
@@ -90,8 +97,31 @@ nav {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
+  margin-top: 40px;
 }
 
 #contactIcon {
   width: 15%;
+}
+
+#contactForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+#contactForm input, button {
+  margin: 10px;
+}
+
+.formLabel {
+  text-align: center;
+}
+
+#submitButton {
+  width: fit-content;
+  background-color: antiquewhite;
+  border-radius: 15%;
+  padding: 2px;
 }
