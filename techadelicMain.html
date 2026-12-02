@@ -11,7 +11,7 @@
     <nav> <!-- look into css grid method -->
         <img class="navIcon" id="menuIcon" src="menu.png" alt="Menu">
         <div id="navOptions">
-     .      <a href="techadelicMain.html">Home</a>
+            <a href="techadelicMain.html">Home</a>
             <a href="techadelicComputers.html">Computers</a>
             <a href="techadelicPhones.html">Phones</a>
             <a href="techadelicConsoles.html">Consoles</a>
@@ -34,7 +34,7 @@
     </header>
 
     <div id="cardsDiv">
-      <article id="cardCarousel">
+      <article id="cardCarousel" class="outerCard">
         <div id="consoleCard" class="card">
           <img class="cardImage" id="vectrex" src="vectrex.jpg" alt="vectrex console">
           <a id="consolesLink" class="cardLink" href="techadelicConsoles.html" target="_blank">Consoles</a>
@@ -51,14 +51,22 @@
         </div>
       </article>
 
-      <aside id="contactCard">
+      <aside id="contactCard" class="outerCard">
         <img id="contactIcon" src="mail-dot.png" alt="mail icon">
 
         <h2 id="contactTitle">Sign up for our newsletter!</h2>
         
-        < id="contactForm">
+        <form id="contactForm">
           <label for="firstName" id="fNameLabel" class="formLabel">First Name</label>
-          <input type="text"></input>
+          <input type="text" id="firstName" name="firstName">
+
+          <label for="lastName" id="lNameLabel" class="formLabel">Last Name</label> 
+          <input type="text" id="lastName" name="lastName">
+          
+          <label for="emailAddress" id="eAddressLabel" class="formLabel">Email Address</label>
+          <input type="email" id="emailAddress" name="emailAddress">
+
+          <input type="submit" id="submitButton" value="submit">
         </form>
       </aside>
  
