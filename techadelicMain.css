@@ -3,6 +3,7 @@ html {
 }
 
 nav {
+  width: 100%;
   display: flex;
   flex-direction: row;
   justify-content: space-around;
@@ -27,15 +28,25 @@ nav {
   display: none;
 }
 
+header {
+  margin-top: 30px;
+}
+
 #headerImage {
-  padding-top: 10px;
+  padding-top: 30px;
   height: 500px;
-  background-image: url(tv.jpg);
+  background-image: url(static-tv-static.gif);
   background-color: #652e87;
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   position: relative;
+  border: #492163 2px dotted;
+}
+
+#tvOverlayImg {
+  width: 100%;
+  z-index: 1;
 }
 
 #headerHeading {
