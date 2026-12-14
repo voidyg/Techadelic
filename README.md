@@ -25,3 +25,8 @@ Techadelic is an e-commerce website concept designed by Maggie Morgan for the CA
 - Open techadelicMain.html in a web browser.
 - Navigate through the website using the navigation menu.
 
+# Limitations
+## In progress: 
+- shopping cart feature
+- search feature
+- about me page
