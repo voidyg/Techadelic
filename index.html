@@ -6,19 +6,23 @@
     <link rel="stylesheet" href="techadelicMain.css">
     <script src="techadelicMain.js"></script>
     <title>Techadelic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav> <!-- look into css grid method -->
+    <nav>
+      <div id="optionsContainer"> 
         <img class="navIcon" id="menuIcon" src="menu.png" alt="Menu">
         <div id="navOptions">
-            <a href="index.html">Home</a>
+            <a href="techadelicMain.html">Home</a>
             <a href="techadelicComputers.html">Computers</a>
             <a href="techadelicPhones.html">Phones</a>
             <a href="techadelicConsoles.html">Consoles</a>
             <a href="techadelicAbout.html">About</a>
         </div>
 
-        <p id="navText">Free shipping on all orders $50+</p>
+      <p id="navText">Free shipping on all orders $50+</p>
 
       <img class="navIcon" id="searchIcon" src="search.png" alt="magnifying glass icon">
       <img class="navIcon" id="cartIcon" src="shopping-cart.png" alt="shopping cart icon">
@@ -26,9 +30,8 @@
     </nav>
   
     <header>
-      <img id="tvOverlayImg" url="tvoverlay.png" alt="retro tv frame">
       <div id="headerImage">
-        
+        <img id="tvOverlay" src="tvoverlay.png" alt="tv screen overlay">
         <div id="headerHeading">
           <h1 id="headingText">Techadelic</h1>
         </div>
